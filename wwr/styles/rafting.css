@@ -406,7 +406,7 @@ article img {
     font-weight: 600;
 }
 
-/*--HOME-PAGE--*
+/*--HOME-PAGE--*/
 .home-hero {
     position: relative;
     width: 100%;
@@ -572,7 +572,7 @@ article img {
     margin-bottom: 10px;
 }
 
-/*--TRIPS--*
+/*--TRIPS--*/
 .trips-hero {
     text-align: center;
     background-color: var(--accent1-color);
